@@ -3,7 +3,7 @@ import Link from "next/link";
 import AnimatedNumber from "./AnimatedNumber";
 import { PeriodTransition, PendingArea } from "./PeriodTransition";
 import PeriodControl from "./PeriodControl";
-import { Breakdown, Funnel, TextLink, type FunnelStage } from "./Viz";
+import { Breakdown, Funnel, TextLink, type FunnelStage } from "./VizOld";
 import RecentOrders, { type RecentOrder } from "./RecentOrders";
 import LiveVisitors from "@/components/painel/LiveVisitors";
 import ReconcileOnMount from "@/components/painel/ReconcileOnMount";
